@@ -17,6 +17,7 @@ Each of these functions should be able to perform the core functions outlined be
 * Delete existing records
 
 **Group Members and there allocated area to develop.**
+* Group - Shopping List
 * Bradley - Personal Information
 * Bayton - Contact Details
 * Mustafa - Appointments
