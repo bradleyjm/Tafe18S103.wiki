@@ -12,6 +12,6 @@ Prior to being commited to GitHub as the master version, the development on one 
 
 The project is now being suimutaniously developed by the following members.
 
-Bradley
-Bayton
-Mustafa
+* Bradley
+* Bayton
+* Mustafa
